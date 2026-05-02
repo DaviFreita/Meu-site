@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Davi Da Silva Freitas | Developer</title>
+
+    <meta name="description" content="Página pessoal de Davi Da Silva Freitas, desenvolvedor backend em formação com experiência em Java, Spring, AWS, APIs e robótica.">
+
+    <meta name="robots" content="index, follow">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body{
+            background:#0f172a;
+            color:#f8fafc;
+        }
+
+        .container{
+            width:90%;
+            max-width:1200px;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .hero{
+            min-height:90vh;
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            flex-wrap:wrap;
+            gap:40px;
+        }
+
+        .hero-text{
+            flex:1;
+        }
+
+        .hero-text h3{
+            color:#38bdf8;
+            font-size:22px;
+            margin-bottom:10px;
+        }
+
+        .hero-text h1{
+            font-size:68px;
+            line-height:1.1;
+            margin-bottom:20px;
+        }
+
+        .hero-text p{
+            font-size:18px;
+            color:#cbd5e1;
+            max-width:700px;
+            line-height:1.8;
+        }
+
+        .buttons{
+            margin-top:30px;
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .btn{
+            padding:14px 28px;
+            border-radius:10px;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn-primary{
+            background:#2563eb;
+            color:white;
+        }
+
+        .btn-primary:hover{
+            background:#1d4ed8;
+        }
+
+        .btn-outline{
+            border:2px solid #38bdf8;
+            color:#38bdf8;
+        }
+
+        .btn-outline:hover{
+            background:#38bdf8;
+            color:#0f172a;
+        }
+
+        .card-profile{
+            width:350px;
+            background:#111827;
+            border:1px solid #1e293b;
+            border-radius:20px;
+            padding:30px;
+            box-shadow:0 0 30px rgba(37,99,235,0.2);
+        }
+
+        .card-profile h2{
+            margin-bottom:20px;
+            color:#38bdf8;
+        }
+
+        .info{
+            margin-bottom:15px;
+            color:#cbd5e1;
+        }
+
+        section{
+            margin-top:80px;
+        }
+
+        .title{
+            font-size:38px;
+            margin-bottom:40px;
+            color:#38bdf8;
+        }
+
+        .skills{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+            gap:20px;
+        }
+
+        .skill{
+            background:#111827;
+            border:1px solid #1e293b;
+            padding:25px;
+            border-radius:16px;
+            text-align:center;
+            transition:0.3s;
+        }
+
+        .skill:hover{
+            transform:translateY(-5px);
+            border-color:#2563eb;
+            box-shadow:0 0 20px rgba(37,99,235,0.3);
+        }
+
+        .skill h4{
+            margin-top:10px;
+            font-size:20px;
+        }
+
+        .projects{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+            gap:25px;
+        }
+
+        .project{
+            background:#111827;
+            padding:30px;
+            border-radius:18px;
+            border:1px solid #1e293b;
+            transition:0.3s;
+        }
+
+        .project:hover{
+            transform:scale(1.02);
+            border-color:#38bdf8;
+        }
+
+        .project h3{
+            margin-bottom:15px;
+            color:#38bdf8;
+        }
+
+        .project p{
+            color:#cbd5e1;
+            line-height:1.7;
+        }
+
+        .timeline{
+            display:flex;
+            flex-direction:column;
+            gap:25px;
+        }
+
+        .timeline-item{
+            background:#111827;
+            padding:25px;
+            border-left:4px solid #2563eb;
+            border-radius:10px;
+        }
+
+        .timeline-item h3{
+            margin-bottom:8px;
+        }
+
+        .timeline-item span{
+            color:#94a3b8;
+            font-size:14px;
+        }
+
+        .timeline-item p{
+            margin-top:10px;
+            color:#cbd5e1;
+            line-height:1.7;
+        }
+
+        footer{
+            margin-top:80px;
+            padding:30px;
+            text-align:center;
+            border-top:1px solid #1e293b;
+            color:#94a3b8;
+        }
+
+        @media(max-width:900px){
+
+            .hero{
+                flex-direction:column;
+            }
+
+            .hero-text h1{
+                font-size:48px;
+            }
+
+            .card-profile{
+                width:100%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <section class="hero">
+
+            <div class="hero-text">
+
+                <h3>Backend Developer</h3>
+
+                <h1>Davi Da Silva Freitas</h1>
+
+                <p>
+                    Estudante de Tecnologia da Informação focado em desenvolvimento backend,
+                    APIs REST, automação e sistemas escaláveis. Experiência com Java,
+                    Spring Boot, AWS, SQL e projetos de robótica utilizando ESP8266.
+                </p>
+
+                <div class="buttons">
+
+                    <a href="https://github.com/DaviFreita"
+                       class="btn btn-primary"
+                       target="_blank">
+
+                        GitHub
+
+                    </a>
+
+                    <a href="https://linkedin.com/in/SEU_LINK"
+                       class="btn btn-outline"
+                       target="_blank">
+
+                        LinkedIn
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="card-profile">
+
+                <h2>Informações</h2>
+
+                <div class="info">
+                    📍 Pau dos Ferros - RN
+                </div>
+
+                <div class="info">
+                    📧 davi123.com.br@gmail.com
+                </div>
+
+                <div class="info">
+                    📱 +55 (83) 98145-7924
+                </div>
+
+                <div class="info">
+                    🎓 BTI - UFERSA
+                </div>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2 class="title">Tecnologias</h2>
+
+            <div class="skills">
+
+                <div class="skill">
+                    <h4>Java</h4>
+                </div>
+
+                <div class="skill">
+                    <h4>Spring Boot</h4>
+                </div>
+
+                <div class="skill">
+                    <h4>AWS</h4>
+                </div>
+
+                <div class="skill">
+                    <h4>SQL</h4>
+                </div>
+
+                <div class="skill">
+                    <h4>Git</h4>
+                </div>
+
+                <div class="skill">
+                    <h4>Linux</h4>
+                </div>
+
+                <div class="skill">
+                    <h4>REST API</h4>
+                </div>
+
+                <div class="skill">
+                    <h4>C / C++</h4>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2 class="title">Projetos</h2>
+
+            <div class="projects">
+
+                <div class="project">
+
+                    <h3>⚽ Futebol de Robôs IEEE</h3>
+
+                    <p>
+                        Desenvolvimento de robôs autônomos para competição IEEE,
+                        utilizando ESP8266, comunicação ESP-NOW, controle PWM
+                        de motores e estratégias em tempo real.
+                    </p>
+
+                </div>
+
+                <div class="project">
+
+                    <h3>🔗 Encurtador de URL</h3>
+
+                    <p>
+                        Sistema desenvolvido em C com interface terminal e integração
+                        com Apache utilizando CGI para hospedagem web.
+                    </p>
+
+                </div>
+
+                <div class="project">
+
+                    <h3>☁️ Automações com AWS</h3>
+
+                    <p>
+                        Estudos e implementação de soluções utilizando AWS,
+                        integração de serviços e automações utilizando n8n.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2 class="title">Experiência & Formação</h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+
+                    <h3>Estágio de Marketing</h3>
+
+                    <span>Momentus • Ago 2025 - Mai 2026</span>
+
+                    <p>
+                        Desenvolvimento de artes e campanhas digitais para redes sociais,
+                        aumentando o alcance da marca e presença online.
+                    </p>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <h3>Bacharelado em Tecnologia da Informação</h3>
+
+                    <span>UFERSA • Em andamento</span>
+
+                    <p>
+                        Formação voltada para desenvolvimento de software,
+                        computação, redes, banco de dados e arquitetura de sistemas.
+                    </p>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <h3>Técnico em Programação de Jogos Digitais</h3>
+
+                    <span>ECIT Valdemiro Wanderley • 2023</span>
+
+                    <p>
+                        Formação técnica com foco em lógica de programação,
+                        desenvolvimento de jogos e fundamentos computacionais.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2 class="title">Idiomas</h2>
+
+            <div class="skills">
+
+                <div class="skill">
+                    <h4>Português</h4>
+                    <p>Nativo</p>
+                </div>
+
+                <div class="skill">
+                    <h4>Inglês</h4>
+                    <p>Intermediário</p>
+                </div>
+
+                <div class="skill">
+                    <h4>Espanhol</h4>
+                    <p>Intermediário</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 • Desenvolvido por Davi Da Silva Freitas
+        </footer>
+
+    </div>
+
+</body>
+</html>
